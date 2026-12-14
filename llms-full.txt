@@ -48,7 +48,7 @@ Probability · Daily puzzles thinkinodds.com
 
 [Think in Odds](https://thinkinodds.com)
 
-LATEST WRITING
+[FROM THE BLOG](https://davidzlchen.com/blog/)
 
 ![Pokémon Sleep Field Notes, illustrated with Ampharos, Latias, and Aggron](https://davidzlchen.com/pokemon-sleep/social-preview.jpg?v=field-notes)
 
@@ -91,7 +91,7 @@ FIELD NOTES
 
 # Things I’m building. What I’m learning.
 
-The stories behind the projects, including the parts that took a few tries.
+I started Pokémon Sleep Field Notes because I kept opening the same helper screens to decide where to spend my candy. Here’s how I turned that question into a research journal.
 
 ![Pokémon Sleep Field Notes, illustrated with Ampharos, Latias, and Aggron](https://davidzlchen.com/pokemon-sleep/social-preview.jpg?v=field-notes)
 
@@ -99,11 +99,15 @@ October 3, 2026 · Build story
 
 ## How I built Pokémon Sleep Field Notes with Codex
 
-How I built Pokémon Sleep Field Notes with Codex, and a template for making your own research journal.
+See how I brought the collection and item bag together, then use the public template to start your own journal.
 
 Read the build story
 
 [How I built Pokémon Sleep Field Notes with Codex](https://davidzlchen.com/blog/pokemon-sleep-repository/)
+
+## Which Pokémon should I level up?
+
+For a recipe you want to cook, use the [ingredient analyzer](https://davidzlchen.com/pokemon-sleep/ingredients/) to find a helper that gathers what you’re missing. Try the next unlock in the [daily production analyzer](https://davidzlchen.com/pokemon-sleep/analyzer/), then check the candy and Dream Shard costs in the [upgrade planner](https://davidzlchen.com/pokemon-sleep/upgrades/).
 
 
 ---
@@ -215,7 +219,7 @@ POKÉMON SLEEP · FIELD NOTES
 
 A record of quiet progress: island milestones, familiar helpers, and a little preparation for the next good night.
 
-[Explore the Pokémon ↗](https://davidzlchen.com/pokemon-sleep/#collection) [Ingredient analyzer ↗](https://davidzlchen.com/pokemon-sleep/ingredients/) [Christmas planner ↗](https://davidzlchen.com/pokemon-sleep/christmas/) [Best opportunities to level up ↗](https://davidzlchen.com/pokemon-sleep/upgrades/)
+[Explore the Pokémon ↗](https://davidzlchen.com/pokemon-sleep/#collection) [Production analyzer ↗](https://davidzlchen.com/pokemon-sleep/analyzer/) [Ingredient analyzer ↗](https://davidzlchen.com/pokemon-sleep/ingredients/) [Christmas planner ↗](https://davidzlchen.com/pokemon-sleep/christmas/) [Best opportunities to level up ↗](https://davidzlchen.com/pokemon-sleep/upgrades/)
 
 
 ---
@@ -230,9 +234,11 @@ POKÉMON SLEEP · THE DAILY HAUL
 
 # A little help, a whole day’s worth✦
 
-How much can one helper bring in? Explore their berries, ingredients, skill triggers, Snorlax strength, and Dream Shards over a typical day.
+Estimate a Pokémon Sleep helper’s daily berries, ingredients, skill triggers, Snorlax strength and Dream Shards. Start with a custom build or a helper from David’s collection.
 
-Loading species and saved helpers…
+## What changes at level 30?
+
+Try level 29, then 30, keeping the sleep and collection schedule the same. The second ingredient slot opens at 30. If it adds a different food, check how much of the first ingredient you still get per day. Compare other helpers in the [ingredient analyzer](https://davidzlchen.com/pokemon-sleep/ingredients/) or check the cost in the [upgrade planner](https://davidzlchen.com/pokemon-sleep/upgrades/).
 
 This analyzer needs JavaScript to calculate production in your browser.
 
@@ -249,9 +255,11 @@ POKÉMON SLEEP · GROWING ROOM
 
 # Best opportunities to level up✦
 
-Plan around specialist milestones: ingredients at 30/60, skills at 25/50, and continued levels for strong berry helpers. Compare costs before spending.
+Compare Pokémon Sleep upgrades in David’s saved collection. Look for ingredient unlocks at levels 30 and 60, subskills at 25 and 50, and daily strength gains for berry specialists.
 
-Loading your saved collection…
+## Can two upgrades fit the same budget?
+
+Set a Dream Shard budget and choose how much family candy to keep in reserve. Add both milestones to the spending plan to see their combined cost. Two helpers in the same evolution family draw from one candy supply. To test a different build first, use the [production analyzer](https://davidzlchen.com/pokemon-sleep/analyzer/).
 
 
 ---
@@ -266,19 +274,13 @@ POKÉMON SLEEP · INGREDIENT SPECIALISTS
 
 # Ingredient analyzer✦
 
-Your best farmer for each ingredient, the upgrades worth considering in each saved build, and what it costs to get there. Every candidate also shows its level-60 ingredient unlock, production, and total resource cost. AAA means the same ingredient in all three slots, including the locked slot at 60.
+Choose a food to compare Pokémon Sleep helpers in David’s saved collection. For tonight’s meal, rank by “Best current output”. For a longer plan, switch to “Highest practical output” and compare the candy and Dream Shard costs.
+
+## Why is a helper missing?
+
+The AAA filter requires the same ingredient in all three slots, even the one locked until level 60. Turn off “AAA lines only” to include mixed builds. Try a different collection schedule in the [production analyzer](https://davidzlchen.com/pokemon-sleep/analyzer/).
 
 [Best opportunities to level up →](https://davidzlchen.com/pokemon-sleep/upgrades/) · [Christmas spending planner →](https://davidzlchen.com/pokemon-sleep/christmas/)
-
-## Choose an ingredient
-
-Filters
-
-Saved collectionRank saved candidates
-
-AAA lines only Include unevolved saved helpersFind a helper
-
-Loading the saved collection…
 
 
 ---
