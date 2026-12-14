@@ -8,16 +8,10 @@ POKÉMON SLEEP · INGREDIENT SPECIALISTS
 
 # Ingredient analyzer✦
 
-Your best farmer for each ingredient, the upgrades worth considering in each saved build, and what it costs to get there. Every candidate also shows its level-60 ingredient unlock, production, and total resource cost. AAA means the same ingredient in all three slots, including the locked slot at 60.
+Choose a food to compare Pokémon Sleep helpers in David’s saved collection. For tonight’s meal, rank by “Best current output”. For a longer plan, switch to “Highest practical output” and compare the candy and Dream Shard costs.
+
+## Why is a helper missing?
+
+The AAA filter requires the same ingredient in all three slots, even the one locked until level 60. Turn off “AAA lines only” to include mixed builds. Try a different collection schedule in the [production analyzer](https://davidzlchen.com/pokemon-sleep/analyzer/).
 
 [Best opportunities to level up →](https://davidzlchen.com/pokemon-sleep/upgrades/) · [Christmas spending planner →](https://davidzlchen.com/pokemon-sleep/christmas/)
-
-## Choose an ingredient
-
-Filters
-
-Saved collectionRank saved candidates
-
-AAA lines only Include unevolved saved helpersFind a helper
-
-Loading the saved collection…

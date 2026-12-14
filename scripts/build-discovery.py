@@ -69,6 +69,8 @@ def markdown(node, url):
         return re.sub(r'\s+', ' ', node)
     if node.attrs.get('aria-hidden') == 'true' or 'hidden' in node.attrs:
         return ''
+    if 'data-discovery-skip' in node.attrs:
+        return ''
     if node.tag in {'script', 'style', 'svg', 'aside', 'nav', 'button', 'input', 'select'}:
         return ''
     if {'desk', 'hero-art', 'writing-art'} & set(node.attrs.get('class', '').split()):

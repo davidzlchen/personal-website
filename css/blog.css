@@ -71,3 +71,8 @@
  .writing-card-copy { padding: 24px; }
  .writing-card h2 { font-size: 24px; }
 }
+
+.blog-tools { margin-top: 40px; max-width: 65ch; }
+.blog-tools h2 { font-size: 24px; margin-bottom: 12px; }
+.blog-tools p { color: #53675f; line-height: 1.8; }
+.blog-tools a { text-decoration: underline; text-underline-offset: 3px; }
