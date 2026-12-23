@@ -2,7 +2,7 @@
 .back-link { color: var(--muted); text-decoration: none; font-size: 13px; }
 .analyzer-intro { margin: 48px 0 36px; max-width: 740px; }
 .analyzer-intro h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1.08; margin: 16px 0 22px; letter-spacing: -2px; }
-.analyzer-intro > p:last-child { font-size: 18px; color: var(--muted); max-width: 580px; line-height: 1.6; }
+.analyzer-intro > p:not(.eyebrow) { font-size: 18px; color: var(--muted); max-width: 580px; line-height: 1.6; }
 .analyzer-layout { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: start; }
 .build-panel, .results-panel { background: #fffefa; border: 1px solid var(--line); border-radius: 24px; padding: 28px; }
 .results-panel { position: static; background: #eef3e9; }

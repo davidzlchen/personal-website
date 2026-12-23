@@ -48,7 +48,7 @@ Probability · Daily puzzles thinkinodds.com
 
 [Think in Odds](https://thinkinodds.com)
 
-LATEST WRITING
+[FROM THE BLOG](https://davidzlchen.com/blog/)
 
 ![Pokémon Sleep Field Notes, illustrated with Ampharos, Latias, and Aggron](https://davidzlchen.com/pokemon-sleep/social-preview.jpg?v=field-notes)
 
