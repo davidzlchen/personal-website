@@ -28,9 +28,13 @@ const off=harness({choice:'granted',search:'?analytics=off'});assert.equal(off.s
 h.ctx.storageListener({key:'personal-site.analytics.v1',newValue:'denied'});assert.equal(h.ctx['ga-disable-G-E4D48915NT'],true);
 console.log('Consent, privacy signals, host gating, safe event parameters, opt-out, and cross-tab revocation passed.');
 
-for (const path of ['/blog/', '/pokemon-sleep/analyzer/', '/pokemon-sleep/ingredients/', '/pokemon-sleep/upgrades/']) {
+for (const path of [
+  '/', '/blog/', '/blog/pokemon-sleep-repository/', '/privacy/', '/pokemon-sleep/',
+  '/pokemon-sleep/analyzer/', '/pokemon-sleep/ingredients/', '/pokemon-sleep/upgrades/', '/pokemon-sleep/christmas/',
+]) {
   const html = fs.readFileSync('.' + path + 'index.html', 'utf8');
   assert.equal(html.match(/src="\/js\/analytics\.js"/g)?.length, 1, path);
+  assert.equal(html.match(/href="\/css\/analytics\.css"/g)?.length, 1, path);
   assert.doesNotMatch(html, /googletagmanager\.com|google-analytics\.com|\bgtag\(/);
   for (const choice of ['granted', 'denied']) {
     assert.match(html, new RegExp('<button[^>]*data-analytics-choice="' + choice + '"'));
@@ -51,4 +55,4 @@ for (const path of ['/blog/', '/pokemon-sleep/analyzer/', '/pokemon-sleep/ingred
   assert.equal(page.ctx['ga-disable-G-E4D48915NT'], true);
   assert.equal(page.ctx.dataLayer.at(-1)[2].analytics_storage, 'denied');
 }
-console.log('Blog and Sleep tool consent controls and mocked GA4 configuration passed.');
+console.log('Public page consent controls and mocked GA4 configuration passed.');

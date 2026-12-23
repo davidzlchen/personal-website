@@ -132,6 +132,9 @@ def generate():
         ]
         if post:
             graph[-1].update(headline=next(plain(n).strip() for n in doc if n.tag == 'h1'), datePublished=date, mainEntityOfPage=url)
+            modified = next((n.attrs['datetime'] for n in doc if n.tag == 'time' and 'data-date-modified' in n.attrs), None)
+            if modified:
+                graph[-1]['dateModified'] = modified
             image = next((n.attrs['content'] for n in doc if n.tag == 'meta' and n.attrs.get('property') == 'og:image'), None)
             if image:
                 graph[-1]['image'] = image
