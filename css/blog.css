@@ -13,7 +13,7 @@
 .article-head { padding-bottom: 36px; border-bottom: 1px solid var(--line); }
 .article-head .post-meta { margin-bottom: 0; }
 .article-layout { display: grid; grid-template-columns: minmax(0, 680px) 170px; gap: 54px; padding-top: 44px; }
-.article-body { min-width: 0; overflow-wrap: anywhere; font-size: 17px; line-height: 1.9; }
+.article-body { min-width: 0; overflow-wrap: anywhere; font-size: 17px; line-height: 1.72; }
 .article-body h2 { font-size: 27px; letter-spacing: -0.6px; line-height: 1.4; margin-top: 40px; margin-bottom: 18px; scroll-margin-top: 30px; }
 .article-body h2:first-child { margin-top: 0; }
 .article-body p, .article-body ul, .article-body ol { margin-bottom: 23px; }
@@ -22,6 +22,7 @@
 .article-body code { font-size: 0.9em; overflow-wrap: anywhere; }
 .article-body blockquote { margin: 28px 0; padding: 24px 26px; background: #e8eddf; border-left: 3px solid #789176; line-height: 1.8; }
 .article-body blockquote p:last-child { margin-bottom: 0; }
+.article-toc-mobile { display: none; }
 .article-aside { font-size: 14px; line-height: 1.8; }
 .article-aside nav { position: sticky; top: 28px; }
 .article-aside a { display: block; margin-bottom: 12px; color: #53675f; }
@@ -40,6 +41,10 @@
  .blog-main h1 { letter-spacing: -1.4px; }
  .post-card, .article-layout { grid-template-columns: 1fr; gap: 18px; }
  .article-aside { display: none; }
+ .article-toc-mobile { display: block; border-bottom: 1px solid var(--line); }
+ .article-toc-mobile summary { padding: 15px 0; font-weight: 600; cursor: pointer; }
+ .article-toc-mobile a { display: block; padding: 10px 0; line-height: 1.5; color: #53675f; text-decoration: underline; text-underline-offset: 4px; }
+ .article-layout { max-width: 680px; margin-inline: auto; padding-top: 0; }
  .blog-deck { font-size: 18px; }
  .blog-page footer { padding: 22px; font-size: 14px; flex-wrap: wrap; }
  .article-body blockquote { padding: 20px; }

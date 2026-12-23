@@ -34,9 +34,9 @@ I also wanted to see how my collection changes. How much sleep EXP did my helper
 
 A single export shows where I am today. Taking snapshots over time gives me a record I can come back to, so I don’t have to rely on memory or a folder full of screenshots. The aim is to make the slow accumulation of progress visible, and use it to make better investment decisions.
 
-The saved snapshots are a starting point: they preserve each Pokémon’s XP totals alongside the roster, supplies, Dream Shard balance, researcher rank, and island records. I can revisit a saved collection, but automated progress comparisons and event-investment recommendations are still future work.
+Each snapshot records my helpers’ XP totals, roster, supplies, Dream Shard balance, researcher rank, and island records. If I have 2,000 more Dream Shards than I did last week, I can see how much my balance grew. To know how many I earned, I’d also need to know how many I spent. Likewise, a helper’s XP total doesn’t tell me how much came from sleep.
 
-For the analysis I want, I’ll need to distinguish sleep EXP from other EXP sources, and Dream Shards earned from changes in the balance after spending. The current snapshots don’t yet calculate those breakdowns.
+**Update, December 14, 2026.** I now use the [Ingredient Analyzer](https://davidzlchen.com/pokemon-sleep/ingredients/) to find my best producers for each ingredient. Then I [compare level-up costs and production gains](https://davidzlchen.com/pokemon-sleep/upgrades/). For the holiday event, the [Christmas Candy Boost Planner](https://davidzlchen.com/pokemon-sleep/christmas/) shows me how much candy I’d save and how many extra Dream Shards I’d spend.
 
 [![The dated supplies snapshot showing Dream Shards, ingredients, Pokémon candy stacks, and search controls.](https://davidzlchen.com/blog/pokemon-sleep-repository/images/supplies.jpg)](https://davidzlchen.com/blog/pokemon-sleep-repository/images/supplies.jpg)The item bag records resource balances alongside the Pokémon roster in each dated snapshot. Select the image to view it at full size.
 
@@ -54,7 +54,7 @@ A decoded response still isn’t a useful collection. Its species IDs are game-s
 
 We built an offline mapper and checked examples against the game. XP progress comes from the Pokémon’s species-specific level curve. Displayed main-skill levels account for the stored level, unlocked Skill Level Up bonuses, and the skill’s cap. Even a skill’s English label number can differ from its internal ID.
 
-Special cases mattered too. A Neutralizing Mint preserves the original nature while removing its effects. Mew’s selected skill needs additional interpretation, and the empty Mythical slots need an “Eureka Seed needed” label. Unknown values stay unavailable rather than being filled with plausible guesses. Some species defaults still carry a community-reference provenance.
+Special cases mattered too. A Neutralizing Mint preserves the original nature while removing its effects. Mew’s selected skill needs additional interpretation, and the empty Mythical slots need a “Eureka Seed needed” label. Unknown values stay unavailable rather than being filled with plausible guesses. Some species defaults still carry a community-reference provenance.
 
 [![Ampharos helper details showing EXP progress, Charge Strength M, ingredient slots, subskills, and nature.](https://davidzlchen.com/blog/pokemon-sleep-repository/images/helper-details.jpg)](https://davidzlchen.com/blog/pokemon-sleep-repository/images/helper-details.jpg)Charge king’s detail view: EXP progress, ingredient unlocks, subskills, and nature in one place. Select the image to view it at full size.
 

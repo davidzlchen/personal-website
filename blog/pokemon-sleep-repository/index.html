@@ -14,6 +14,18 @@
                 <a href="/#projects">Projects</a><a href="/blog/" aria-current="page">Blog</a><a href="/#about">About</a>
             </nav>
         </header><main class="blog-main" id="content"><header class="article-head"><p class="eyebrow">POKÉMON SLEEP · BUILD STORY</p><h1>How I built Pokémon Sleep<br>Field Notes with Codex.</h1><p class="blog-deck">A personal research journal for island milestones, familiar helpers, and planning what to build next.</p><p class="post-meta">David Z. Chen · <time datetime="2026-10-03">October 3, 2026</time></p></header>
+<nav class="article-toc-mobile" aria-label="On this page">
+  <details>
+    <summary>In this story</summary>
+    <a href="#collection">Investment decisions</a>
+    <a href="#progress">Progress over time</a>
+    <a href="#capture">Getting the data</a>
+    <a href="#mapping">Mapping the fields</a>
+    <a href="#publishing">Publishing safely</a>
+    <a href="#make-your-own">Make your own</a>
+    <a href="#lessons">What I learned</a>
+  </details>
+</nav>
 <div class="article-layout"><article class="article-body">
 <figure class="article-figure"><a href="/blog/pokemon-sleep-repository/images/field-notes.jpg" aria-label="View Field Notes screenshot at full size"><img src="/blog/pokemon-sleep-repository/images/field-notes.jpg" width="1440" height="1250" alt="Pokémon Sleep Field Notes homepage with featured helpers, researcher rank, and illustrated island milestones." loading="lazy" decoding="async"></a><figcaption>Pokémon Sleep Field Notes brings the research journey and the Pokémon box together. Select the image to view it at full size.</figcaption></figure>
 <h2 id="collection">Which Pokémon should I invest in?</h2>
@@ -26,8 +38,8 @@
 <h2 id="progress">A record of progress over time</h2>
 <p>I also wanted to see how my collection changes. How much sleep EXP did my helpers gain this week? How many Dream Shards did I earn? How far have I moved toward the Pokémon I want to build?</p>
 <p>A single export shows where I am today. Taking snapshots over time gives me a record I can come back to, so I don’t have to rely on memory or a folder full of screenshots. The aim is to make the slow accumulation of progress visible, and use it to make better investment decisions.</p>
-<p>The saved snapshots are a starting point: they preserve each Pokémon’s XP totals alongside the roster, supplies, Dream Shard balance, researcher rank, and island records. I can revisit a saved collection, but automated progress comparisons and event-investment recommendations are still future work.</p>
-<p>For the analysis I want, I’ll need to distinguish sleep EXP from other EXP sources, and Dream Shards earned from changes in the balance after spending. The current snapshots don’t yet calculate those breakdowns.</p>
+<p>Each snapshot records my helpers’ XP totals, roster, supplies, Dream Shard balance, researcher rank, and island records. If I have 2,000 more Dream Shards than I did last week, I can see how much my balance grew. To know how many I earned, I’d also need to know how many I spent. Likewise, a helper’s XP total doesn’t tell me how much came from sleep.</p>
+<p><strong>Update, <time datetime="2026-12-14">December 14, 2026</time>.</strong> I now use the <a href="/pokemon-sleep/ingredients/">Ingredient Analyzer</a> to find my best producers for each ingredient. Then I <a href="/pokemon-sleep/upgrades/">compare level-up costs and production gains</a>. For the holiday event, the <a href="/pokemon-sleep/christmas/">Christmas Candy Boost Planner</a> shows me how much candy I’d save and how many extra Dream Shards I’d spend.</p>
 <figure class="article-figure"><a href="/blog/pokemon-sleep-repository/images/supplies.jpg" aria-label="View screenshot at full size"><img src="/blog/pokemon-sleep-repository/images/supplies.jpg" width="1440" height="650" alt="The dated supplies snapshot showing Dream Shards, ingredients, Pokémon candy stacks, and search controls." loading="lazy" decoding="async"></a><figcaption>The item bag records resource balances alongside the Pokémon roster in each dated snapshot. Select the image to view it at full size.</figcaption></figure>
 <h2 id="capture">Getting the data was the hard part</h2>
 <p>My first approach was straightforward: use computer control and iPhone Mirroring to open the box and read the screens. That ran into a stubborn problem. Taps worked, but automated scrolling didn’t reliably move the details. We had a partial inventory, and guessing the hidden fields wasn’t useful.</p>
@@ -36,7 +48,7 @@
 <h2 id="mapping">Numbers need interpretation</h2>
 <p>A decoded response still isn’t a useful collection. Its species IDs are game-specific IDs, not National Pokédex numbers. Ingredients, natures, and subskills also need reference tables and English labels.</p>
 <p>We built an offline mapper and checked examples against the game. XP progress comes from the Pokémon’s species-specific level curve. Displayed main-skill levels account for the stored level, unlocked Skill Level Up bonuses, and the skill’s cap. Even a skill’s English label number can differ from its internal ID.</p>
-<p>Special cases mattered too. A Neutralizing Mint preserves the original nature while removing its effects. Mew’s selected skill needs additional interpretation, and the empty Mythical slots need an “Eureka Seed needed” label. Unknown values stay unavailable rather than being filled with plausible guesses. Some species defaults still carry a community-reference provenance.</p>
+<p>Special cases mattered too. A Neutralizing Mint preserves the original nature while removing its effects. Mew’s selected skill needs additional interpretation, and the empty Mythical slots need a “Eureka Seed needed” label. Unknown values stay unavailable rather than being filled with plausible guesses. Some species defaults still carry a community-reference provenance.</p>
 <figure class="article-figure article-figure--portrait"><a href="/blog/pokemon-sleep-repository/images/helper-details.jpg" aria-label="View screenshot at full size"><img src="/blog/pokemon-sleep-repository/images/helper-details.jpg" width="1000" height="1120" alt="Ampharos helper details showing EXP progress, Charge Strength M, ingredient slots, subskills, and nature." loading="lazy" decoding="async"></a><figcaption>Charge king’s detail view: EXP progress, ingredient unlocks, subskills, and nature in one place. Select the image to view it at full size.</figcaption></figure>
 <h2 id="publishing">A small website, with a private boundary</h2>
 <p>The public site is static HTML, CSS, JavaScript, and JSON. Search and helper details run in the browser. There’s no account login on the website and no game session stored in it.</p>
